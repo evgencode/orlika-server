@@ -1,0 +1,230 @@
+{
+  "common": {
+    "ok": "OK"
+  },
+  "error": {
+    "internal": "Internal server error.",
+    "badRequest": "Bad request.",
+    "unauthorized": "Authorization required.",
+    "forbidden": "Not enough permissions.",
+    "notFound": "Not found.",
+    "conflict": "Data conflict.",
+    "validation": "Please check the highlighted fields.",
+    "rateLimit": "Too many attempts. Please wait {{after}}.",
+    "rateLimitTest": "You are running tests too often. Please wait {{after}}.",
+    "emailSend": "Could not send the email. Please try again later.",
+    "file": {
+      "maxSize": "Maximum image size is {{max}} MB.",
+      "maxCount_one": "You can upload at most {{count}} file at a time.",
+      "maxCount_other": "You can upload at most {{count}} files at a time.",
+      "mimetype": "Please upload an image in jpg/jpeg/png/WebP format.",
+      "notFound": "File not found."
+    },
+    "user": {
+      "notFound": "User not found.",
+      "emailExists": "A user with this email already exists.",
+      "loginExists": "A user with this login already exists.",
+      "wrongPassword": "Wrong password.",
+      "limit_one": "You can add at most {{count}} user.",
+      "limit_other": "You can add at most {{count}} users.",
+      "restrictEdit": "You can only edit users of your own company.",
+      "selfOnly": "You can only edit your own profile.",
+      "servingPlace": "The user is serving a table. Free the table or close the order first.",
+      "hasActiveOrders": "The user has unfinished orders. Close or cancel them first."
+    },
+    "zone": {
+      "limit_one": "You can add at most {{count}} zone.",
+      "limit_other": "You can add at most {{count}} zones.",
+      "restrictEdit": "You can only edit zones of your own company.",
+      "restrictDelete": "You can only delete zones of your own company.",
+      "notEmpty": "The zone still has tables. Move or delete them first."
+    },
+    "place": {
+      "limit_one": "You can add at most {{count}} table.",
+      "limit_other": "You can add at most {{count}} tables.",
+      "restrictEdit": "You can only edit tables of your own company.",
+      "restrictDelete": "You can only delete tables of your own company.",
+      "inUse": "The table is occupied or has unfinished orders.",
+      "hasActiveOrders": "The table has unfinished orders."
+    },
+    "category": {
+      "limit_one": "You can add at most {{count}} category.",
+      "limit_other": "You can add at most {{count}} categories.",
+      "restrictEdit": "You can only edit categories of your own company.",
+      "restrictDelete": "You can only delete categories of your own company.",
+      "notFound": "Category not found.",
+      "cyclicParent": "A parent and a child category cannot reference each other.",
+      "notEmpty": "The category contains dishes or subcategories. Move them to another category first."
+    },
+    "product": {
+      "limit_one": "You can add at most {{count}} product.",
+      "limit_other": "You can add at most {{count}} products.",
+      "restrictEdit": "You can only edit products of your own company.",
+      "usedInOrders": "The product is used in unfinished orders: {{orders}}."
+    },
+    "order": {
+      "emptyItems": "No order items provided.",
+      "openItems": "The order still has open items.",
+      "discountTooBig": "The discount exceeds the order total.",
+      "revertFromPrecheckOnly": "Only an order in the \"Pre-check\" status can be returned to work.",
+      "precheckFromInProgressOnly": "Pre-check can only be issued for an order in progress.",
+      "notFound": "Order not found.",
+      "accessDenied": "You have no access to this order."
+    },
+    "company": {
+      "notFound": "Company not found."
+    },
+    "integration": {
+      "tokenRequired": "Security token is required.",
+      "tokenRequiredForSign": "Security token is required to sign the webhook.",
+      "saveFailed": "Could not save the integration.",
+      "timeout": "Timeout: the client server did not respond within {{seconds}} seconds."
+    },
+    "url": {
+      "invalid": "Invalid URL.",
+      "protocol": "Only the http and https protocols are allowed.",
+      "forbidden": "This URL is not allowed."
+    },
+    "register": {
+      "codeInvalid": "Invalid code.",
+      "tooManyAttempts": "Too many invalid attempts. Please request a new confirmation code.",
+      "expired": "The confirmation has expired or the data was not found.",
+      "resendCooldown": "You can request a new code only once every {{minutes}} minutes."
+    },
+    "restore": {
+      "tooManyAttempts": "Too many invalid attempts. Please request password recovery again.",
+      "cooldown": "You can request password recovery only once every {{minutes}} minutes."
+    },
+    "support": {
+      "topicInvalid": "Invalid support topic."
+    },
+    "dashboard": {
+      "periodBothDates": "Pass both period dates (from and to) or neither.",
+      "dateFormat": "Invalid date: the expected format is YYYY-MM-DD.",
+      "fromAfterTo": "The start date cannot be later than the end date.",
+      "periodTooLong": "The maximum period window is {{max}} days."
+    }
+  },
+  "success": {
+    "file": {
+      "upload": "File uploaded successfully.",
+      "delete": "File deleted."
+    },
+    "user": {
+      "add": "User added successfully.",
+      "edit": "User updated successfully.",
+      "delete": "User deleted."
+    },
+    "zone": {
+      "add": "Zone added successfully.",
+      "edit": "Zone updated successfully.",
+      "delete": "Zone deleted."
+    },
+    "place": {
+      "add": "Table added successfully.",
+      "edit": "Table updated successfully.",
+      "delete": "Table deleted."
+    },
+    "category": {
+      "add": "Category added successfully.",
+      "edit": "Category updated successfully.",
+      "activate": "Category activated.",
+      "deactivate": "Category deactivated.",
+      "delete": "Category deleted."
+    },
+    "product": {
+      "add": "Product added successfully.",
+      "edit": "Product updated successfully.",
+      "delete": "Product deleted."
+    },
+    "register": {
+      "codeSent": "A confirmation code has been sent to your email.",
+      "codeResent": "The confirmation code has been sent again.",
+      "done": "Registration complete."
+    },
+    "restore": {
+      "codeSent": "A recovery code has been sent to your email.",
+      "done": "Password changed successfully."
+    }
+  },
+  "validation": {
+    "userName": {
+      "required": "User name is required.",
+      "max": "User name must be at most {{max}} characters."
+    },
+    "companyName": {
+      "required": "Company name is required.",
+      "max": "Company name must be at most {{max}} characters."
+    },
+    "categoryName": {
+      "required": "Category name is required.",
+      "max": "Category name must be at most {{max}} characters."
+    },
+    "productName": {
+      "required": "Product name is required.",
+      "max": "Product name must be at most {{max}} characters."
+    },
+    "placeName": {
+      "required": "Name is required.",
+      "max": "Name must be at most {{max}} characters."
+    },
+    "description": {
+      "max": "Description must be at most {{max}} characters."
+    },
+    "supportMessage": {
+      "required": "Message is required.",
+      "max": "At most {{max}} characters."
+    },
+    "zoneId": {
+      "required": "Please select a service zone."
+    },
+    "email": {
+      "required": "Please enter a contact email.",
+      "max": "The email must be at most {{max}} characters.",
+      "invalid": "Please enter a valid email."
+    },
+    "credential": {
+      "required": "Enter an email or a login.",
+      "max": "Value must be at most {{max}} characters."
+    },
+    "login": {
+      "required": "Login is required.",
+      "length": "Login must be between {{min}} and {{max}} characters.",
+      "format": "Login may contain latin letters, digits, dot, hyphen and underscore, and must start with a letter."
+    },
+    "avatar": {
+      "invalid": "Invalid avatar."
+    },
+    "password": {
+      "empty": "Please enter a password.",
+      "length": "The password must be {{min}} to {{max}} characters long.",
+      "mismatch": "Passwords do not match."
+    },
+    "consent": {
+      "required": "To continue you must give consent to the processing of personal data and accept the Terms of Service."
+    },
+    "code": {
+      "length": "Enter the {{length}}-digit code."
+    },
+    "role": {
+      "invalid": "Available roles: waiter, kitchen, bar."
+    },
+    "supportTopic": {
+      "required": "Please select a topic."
+    },
+    "phone": {
+      "max": "The phone number is too long."
+    }
+  },
+  "label": {
+    "delivery": "Delivery"
+  },
+  "status": {
+    "new": "New",
+    "in_progress": "In progress",
+    "precheck": "Pre-check",
+    "ready": "Ready",
+    "done": "Done",
+    "cancel": "Cancelled"
+  }
+}

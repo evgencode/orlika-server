@@ -1,0 +1,30 @@
+{
+  "register": {
+    "code": {
+      "subject": "Orlika registration confirmation code.",
+      "text": "Your confirmation code: {{code}}"
+    },
+    "success": {
+      "subject": "Orlika registration is complete.",
+      "text": "You have successfully signed up for Orlika. Sign in at {{appUrl}}"
+    }
+  },
+  "restore": {
+    "code": {
+      "subject": "Orlika password recovery code.",
+      "text": "Your password recovery code: {{code}}"
+    },
+    "success": {
+      "subject": "Orlika password changed.",
+      "text": "You or someone else has changed the password for your Orlika account. If it was not you, please contact Orlika support."
+    }
+  },
+  "support": {
+    "topic": {
+      "support": "Technical support",
+      "error": "Report a bug",
+      "suggestion": "Suggestion",
+      "other": "Other"
+    }
+  }
+}
